@@ -4,15 +4,15 @@
 that bus is now. It has no accounts, no advertising and no analytics or tracking. This page says what leaves your phone,
 and why. It says the same as the Privacy screen in the app (Settings → Privacy).
 
-*Last updated: November 26, 2026.*
+*Last updated: December 5, 2026.*
 
 ## Your location
 
 Location is optional. With it on, your phone uses it to find the stops nearest you, the walk to them and which way you
 are facing. It is not sent to us.
 
-Apple's Maps draws the map and, when you tap a walk, gives the directions. Apple handles that under its own privacy
-policy.
+Apple's Maps draws the map and, when you tap a walk or transit directions, gives the directions. Apple handles that
+under its own privacy policy.
 
 ## When you search for a place
 
