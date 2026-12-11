@@ -25,7 +25,8 @@ Times, routes, stops and alerts are each agency's own public data. The map is Ap
 
 - [Metrobus](https://www.wmata.com/service/bus/) — Washington Metropolitan Area Transit Authority
 - [Loudoun County Transit](https://www.loudoun.gov/transit) — Loudoun County, Virginia
-- [Fairfax Connector](https://www.fairfaxcounty.gov/connector) — Fairfax County, Virginia
+- [Fairfax Connector](https://www.fairfaxcounty.gov/connector) — Fairfax County, Virginia.
+  [Visit fairfaxconnector.com for more information.](http://www.fairfaxconnector.com)
 - [Arlington Transit (ART)](https://www.arlingtontransit.com) — Arlington County, Virginia
 - [DASH](https://www.dashbus.com) — Alexandria Transit Company, Alexandria, Virginia
 - [MTA Commuter Bus](https://www.mta.maryland.gov/schedule?type=commuter-bus) — Maryland Transit Administration
@@ -39,3 +40,7 @@ wrong. The app is provided as is, without warranty of any kind.
 ## Privacy
 
 No accounts, no advertising, no analytics or tracking. Read the [privacy policy](privacy.html).
+
+## Terms of use
+
+Using the app means agreeing to its [terms of use](terms.html).
